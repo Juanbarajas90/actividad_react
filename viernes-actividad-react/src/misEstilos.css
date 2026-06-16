@@ -1,0 +1,49 @@
+/* Estilo básico para centrar todo */
+.bloque {
+  max-width: 400px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: sans-serif;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Caja del input y botón */
+.caja {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px;
+  width: 60%;
+  margin-right: 5px;
+}
+
+button {
+  padding: 8px 15px;
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Lista simple */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f4f4f4;
+  padding: 10px;
+  margin: 5px 0;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+}
+
+li button {
+  background-color: red;
+  font-size: 12px;
+}
